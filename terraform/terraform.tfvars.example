@@ -1,0 +1,16 @@
+## Copy this file to terraform.tfvars and adjust values as needed
+## cp terraform.tfvars.example terraform.tfvars
+
+region              = "ap-south-1"
+project             = "shd"
+cluster_name        = "shd-cluster"
+k8s_version         = "1.31"
+vpc_cidr            = "10.0.0.0/16"
+azs                 = ["ap-south-1a", "ap-south-1b"]
+public_subnet_cidrs = ["10.0.1.0/24", "10.0.2.0/24"]
+private_subnet_cidrs = ["10.0.101.0/24", "10.0.102.0/24"]
+
+node_instance_type = "t3.micro"
+nodes_min          = 1
+nodes_max          = 4
+nodes_desired      = 3
