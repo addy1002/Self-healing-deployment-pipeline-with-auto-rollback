@@ -122,3 +122,17 @@ kubectl set image deployment/shd-app shd-app=<your-dockerhub-username>/shd-app:v
 - Replace the bash script with a Jenkins/GitHub Actions native health-gate stage.
 - Add Slack/Email notification on both success and rollback events.
 - Add Prometheus + Grafana for visual MTTR tracking.
+
+##Screenshots
+
+<img width="1470" height="118" alt="Screenshot 2026-07-21 at 3 03 31 PM" src="https://github.com/user-attachments/assets/4ed666e2-14c9-4113-ab70-252db107e655" />
+<img width="1470" height="184" alt="Screenshot 2026-07-21 at 3 03 51 PM" src="https://github.com/user-attachments/assets/1218d0c4-275a-431f-8d15-3e9790b07193" />
+<img width="1463" height="222" alt="Screenshot 2026-07-21 at 3 05 51 PM" src="https://github.com/user-attachments/assets/00395080-ad83-41fc-a1a3-ffcb4336f62e" />
+<img width="1470" height="889" alt="Screenshot 2026-07-21 at 3 10 23 PM" src="https://github.com/user-attachments/assets/645d3013-3809-4640-9b9f-bb52529ca49c" />
+<img width="689" height="411" alt="Screenshot 2026-07-21 at 3 14 04 PM" src="https://github.com/user-attachments/assets/6686ca63-0be2-477b-9009-b3e830258465" />
+
+
+
+
+
+
